@@ -8,7 +8,7 @@ I'm a network engineer from South Africa with a Postgraduate Diploma in Cybersec
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/singalakha-nguluzane/)
 [![Email](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:masingagedi@gmail.com)
-[![Location](https://img.shields.io/badge/📍_South_Africa-333?style=for-the-badge)](https://github.com/s224201565)
+
 
 </div>
 
