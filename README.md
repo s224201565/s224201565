@@ -2,7 +2,7 @@
 
 **Network Engineer | Cybersecurity Postgraduate | Rugby Player**
 
-I'm a network engineer based in Gqeberha, South Africa, currently pursuing a Postgraduate Diploma in Cybersecurity at Nelson Mandela University. I build, secure, and automate networks — and I'm expanding into cloud engineering and DevOps.
+I'm a network engineer based in Gqeberha, South Africa, with a Postgraduate Diploma in Cybersecurity at Nelson Mandela University. I build, secure, and automate networks — and I'm expanding into cloud engineering and DevOps.
 
 ## Education
 
