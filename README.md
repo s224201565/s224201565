@@ -99,6 +99,15 @@ redundancy: VLANs and VTP, OSPF routing, HSRP first-hop redundancy, Rapid PVST+ 
 DHCP, NAT/PAT, ACLs, port security, SSH, and Cisco CME telephony. Includes the live Packet Tracer
 project, all device configurations, an RFC design document, and an Ansible automation project.
 
+### 📡 NetSense — Network Anomaly Detection
+🔗 **[View repository](https://github.com/s224201565/netsense-showcase)**
+
+A two-layer network anomaly detection system for small and medium businesses that can't afford a
+SOC. A MindSpore autoencoder scores each flow from metadata alone (no packet inspection), then
+behavioural host rules catch patient attacks like SSH brute force across 60-second windows.
+Evaluated on CIC-IDS2017: 89.8% combined recall, 98.7% autoencoder precision, and SSH brute force
+detection from 1.1% to 100% with host rules. Built with Python, FastAPI, React, and TypeScript.
+
 ### 🛡️ ITAI402/ICCT401 — Practical security coursework
 🔒 *Full evidence (screenshots + walkthrough) available privately on request*
 
