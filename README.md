@@ -2,13 +2,13 @@
 
 # Hi, I'm Singalakha Nguluzane 👋
 
-**Network Engineer | Cybersecurity Postgraduate | Rugby Player**
+**Network Engineer | Cybersecurity Graduate | Rugby Player**
 
-I'm a network engineer based in Gqeberha, South Africa, with a Postgraduate Diploma in Cybersecurity at Nelson Mandela University. I build, secure, and automate networks — and I'm expanding into cloud engineering and DevOps.
+I'm a network engineer from South Africa with a Postgraduate Diploma in Cybersecurity from Nelson Mandela University. I build, secure, and automate networks — and I'm expanding into cloud engineering and DevOps.
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/singalakha-nguluzane/)
 [![Email](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:masingagedi@gmail.com)
-[![Location](https://img.shields.io/badge/📍_Gqeberha,_South_Africa-333?style=for-the-badge)](https://github.com/s224201565)
+[![Location](https://img.shields.io/badge/📍_South_Africa-333?style=for-the-badge)](https://github.com/s224201565)
 
 </div>
 
@@ -16,9 +16,9 @@ I'm a network engineer based in Gqeberha, South Africa, with a Postgraduate Dipl
 
 ## 🎓 Education
 
-- **Postgraduate Diploma in Cybersecurity** — Nelson Mandela University *(2026)*
+- **Postgraduate Diploma in Cybersecurity** — Nelson Mandela University *(2026, completed)*
 - **Advanced Diploma in Information Technology** — Nelson Mandela University *(2025)*
-- **Diploma in IT (Communication Networks)** — Nelson Mandela University *(2024)*
+- **Diploma in IT (Communication Networks)** — Nelson Mandela University *(2022 – 2024)*
 
 ## 📜 Cisco Networking Academy
 
