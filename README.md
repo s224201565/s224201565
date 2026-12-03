@@ -1,54 +1,93 @@
+<div align="center">
+
 # Hi, I'm Singalakha Nguluzane 👋
 
 **Network Engineer | Cybersecurity Postgraduate | Rugby Player**
 
 I'm a network engineer based in Gqeberha, South Africa, with a Postgraduate Diploma in Cybersecurity at Nelson Mandela University. I build, secure, and automate networks — and I'm expanding into cloud engineering and DevOps.
 
-## Education
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/singalakha-nguluzane/)
+[![Email](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:masingagedi@gmail.com)
+[![Location](https://img.shields.io/badge/📍_Gqeberha,_South_Africa-333?style=for-the-badge)](https://github.com/s224201565)
 
-- 🎓 **Postgraduate Diploma in Cybersecurity** — Nelson Mandela University *(2026 – present)*
-- 🎓 **Advanced Diploma in Information Technology** — Nelson Mandela University *(2025)*
-- 🎓 **Diploma in IT (Communication Networks)** — Nelson Mandela University *(2024)*
-
-## Cisco Networking Academy courses
-
-Completed as Nelson Mandela University modules.
-
-- CyberOps Associate
-- CCNA: Enterprise Networking, Security & Automation
-- CCNAv7: Introduction to Networks
-- Introduction to Cybersecurity
-
-## Technical skills
-
-| Area | Tools & Technologies |
-|------|---------------------|
-| **Networking** | Cisco IOS, VLANs, OSPF, HSRP, STP, EtherChannel, ACLs, NAT, VPNs, firewalls |
-| **Cybersecurity** | Penetration testing, vulnerability assessment, exploitation & privilege escalation, OSINT, incident analysis, security frameworks & compliance, Kali Linux |
-| **Automation** | Ansible, Python, C# |
-| **Cloud & DevOps** | Docker, Terraform, AWS, CI/CD |
-| **Tools** | Nmap, Metasploit, Burp Suite, Wireshark, Packet Tracer, GNS3, Git |
-
-## Current research
-
-🔐 **Securing Image Provenance Through Lightweight Cryptography and Hardware-Based Identity at the Image Sensor Level**
-
-## Beyond the keyboard
-
-🏉 Rugby player for **Madibaz** (Nelson Mandela University) and part-time high school rugby coach.
-
-## Languages
-
-English · isiXhosa · isiZulu
-
-## Get in touch
-
-- 📍 Gqeberha, South Africa
-- 🎓 Nelson Mandela University
+</div>
 
 ---
 
-## Featured projects
+## 🎓 Education
+
+- **Postgraduate Diploma in Cybersecurity** — Nelson Mandela University *(2026)*
+- **Advanced Diploma in Information Technology** — Nelson Mandela University *(2025)*
+- **Diploma in IT (Communication Networks)** — Nelson Mandela University *(2024)*
+
+## 📜 Cisco Networking Academy
+
+Completed as Nelson Mandela University modules.
+
+![CyberOps](https://img.shields.io/badge/CyberOps_Associate-1BA0D7?style=flat-square&logo=cisco&logoColor=white)
+![CCNA](https://img.shields.io/badge/CCNA:_Enterprise_Networking,_Security_&_Automation-1BA0D7?style=flat-square&logo=cisco&logoColor=white)
+![CCNAv7](https://img.shields.io/badge/CCNAv7:_Introduction_to_Networks-1BA0D7?style=flat-square&logo=cisco&logoColor=white)
+![IntroCyber](https://img.shields.io/badge/Introduction_to_Cybersecurity-1BA0D7?style=flat-square&logo=cisco&logoColor=white)
+
+## 🛠️ Technical Skills
+
+**Networking**
+
+![Cisco IOS](https://img.shields.io/badge/Cisco_IOS-1BA0D7?style=flat-square&logo=cisco&logoColor=white)
+![VLANs](https://img.shields.io/badge/VLANs-005F73?style=flat-square)
+![OSPF](https://img.shields.io/badge/OSPF-005F73?style=flat-square)
+![HSRP](https://img.shields.io/badge/HSRP-005F73?style=flat-square)
+![STP](https://img.shields.io/badge/STP-005F73?style=flat-square)
+![EtherChannel](https://img.shields.io/badge/EtherChannel-005F73?style=flat-square)
+![ACLs](https://img.shields.io/badge/ACLs-005F73?style=flat-square)
+![NAT](https://img.shields.io/badge/NAT-005F73?style=flat-square)
+![VPNs](https://img.shields.io/badge/VPNs-005F73?style=flat-square)
+![Firewalls](https://img.shields.io/badge/Firewalls-005F73?style=flat-square)
+
+**Cybersecurity**
+
+![Penetration Testing](https://img.shields.io/badge/Penetration_Testing-E03C31?style=flat-square)
+![Vulnerability Assessment](https://img.shields.io/badge/Vulnerability_Assessment-E03C31?style=flat-square)
+![Exploitation](https://img.shields.io/badge/Exploitation_&_Priv_Esc-E03C31?style=flat-square)
+![OSINT](https://img.shields.io/badge/OSINT-E03C31?style=flat-square)
+![Incident Analysis](https://img.shields.io/badge/Incident_Analysis-E03C31?style=flat-square)
+![Frameworks](https://img.shields.io/badge/Security_Frameworks_&_Compliance-E03C31?style=flat-square)
+![Kali](https://img.shields.io/badge/Kali_Linux-557C94?style=flat-square&logo=kalilinux&logoColor=white)
+
+**Automation & Cloud**
+
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![Ansible](https://img.shields.io/badge/Ansible-EE0000?style=flat-square&logo=ansible&logoColor=white)
+![C#](https://img.shields.io/badge/C%23-512BD4?style=flat-square&logo=dotnet&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
+![Terraform](https://img.shields.io/badge/Terraform-7B42BC?style=flat-square&logo=terraform&logoColor=white)
+![AWS](https://img.shields.io/badge/AWS-232F3E?style=flat-square&logo=amazonwebservices&logoColor=white)
+
+**Tools**
+
+![Nmap](https://img.shields.io/badge/Nmap-4682B4?style=flat-square)
+![Metasploit](https://img.shields.io/badge/Metasploit-2596CD?style=flat-square&logo=metasploit&logoColor=white)
+![Burp Suite](https://img.shields.io/badge/Burp_Suite-FF6633?style=flat-square&logo=burpsuite&logoColor=white)
+![Wireshark](https://img.shields.io/badge/Wireshark-1679A7?style=flat-square&logo=wireshark&logoColor=white)
+![Packet Tracer](https://img.shields.io/badge/Packet_Tracer-1BA0D7?style=flat-square&logo=cisco&logoColor=white)
+![GNS3](https://img.shields.io/badge/GNS3-00A98F?style=flat-square)
+![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
+
+## 🔐 Current Research
+
+**Securing Image Provenance Through Lightweight Cryptography and Hardware-Based Identity at the Image Sensor Level**
+
+## 🏉 Beyond the Keyboard
+
+Rugby player for **Madibaz** (Nelson Mandela University) and part-time high school rugby coach.
+
+## 🌍 Languages
+
+English · isiXhosa · isiZulu
+
+---
+
+## Featured Projects
 
 > A read-only showcase of my work. Browse the folders below to view each project.
 
@@ -112,3 +151,11 @@ assessments above. The scan connected, ran nmap reconnaissance, and started mapp
 surface autonomously, but couldn't complete a full cycle due to RAM constraints (~7.67 GB shared
 across host + 2 VMs + Docker + LLM). The repo includes the full setup guide, troubleshooting
 journal, and screenshots of the live scan.
+
+### 🎟️ Ticketing System — House party ticketing app
+🔗 **[Live demo](https://s224201565.github.io/s224201565/ticketing-system/)** · 📂 [`ticketing-system/`](ticketing-system/)
+
+A single-page web app for running a guest list: create a party, issue a QR-coded ticket per guest,
+share it, and check it at the door with a live camera scanner. Built in plain HTML, CSS, and
+JavaScript, with a neon dark theme and a mobile-first layout. Handles valid, used, and cancelled
+tickets.
