@@ -152,10 +152,3 @@ surface autonomously, but couldn't complete a full cycle due to RAM constraints 
 across host + 2 VMs + Docker + LLM). The repo includes the full setup guide, troubleshooting
 journal, and screenshots of the live scan.
 
-### 🎟️ Ticketing System — House party ticketing app
-🔗 **[Live demo](https://s224201565.github.io/s224201565/ticketing-system/)** · 📂 [`ticketing-system/`](ticketing-system/)
-
-A single-page web app for running a guest list: create a party, issue a QR-coded ticket per guest,
-share it, and check it at the door with a live camera scanner. Built in plain HTML, CSS, and
-JavaScript, with a neon dark theme and a mobile-first layout. Handles valid, used, and cancelled
-tickets.
