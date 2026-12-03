@@ -101,3 +101,14 @@ Includes a step-by-step penetration test of an isolated Metasploitable 2 lab VM,
 practical exam (Samba exploitation, Greenbone vulnerability scan, log analysis and Kill Chain
 mapping), and a 48-page portfolio of evidence. The materials are kept in a private repository and
 shared with reviewers on request.
+
+### 🤖 ARTEX — AI-Driven Penetration Testing
+🔗 **[View repository](https://github.com/s224201565/artex-pentest-portfolio)**
+
+Deployed ARTEX, an autonomous AI-driven penetration testing framework, with a local LLM (Ollama
+running `qwen3:1.7b`) in a resource-constrained VM lab. Set up Docker containers, configured the
+LLM, and launched a live autonomous scan against Metasploitable 2 — the same target from the manual
+assessments above. The scan connected, ran nmap reconnaissance, and started mapping the attack
+surface autonomously, but couldn't complete a full cycle due to RAM constraints (~7.67 GB shared
+across host + 2 VMs + Docker + LLM). The repo includes the full setup guide, troubleshooting
+journal, and screenshots of the live scan.
